@@ -45,7 +45,7 @@ Vertical player movement is reserved for later testing. Targeting behavior is ou
 - Which information is available initially, how much an enemy sighting reveals, and how witnessed interactions are explained.
 - Whether any pause interfaces beyond encyclopedia inspection and level-up selection are needed.
 
-No numerical balance, input scheme, platform, engine, or spell construction architecture is established by these decisions.
+No numerical balance, input scheme, platform, or engine is established by these decisions. [Spellcrafting](Spellcrafting) selects event-based composition; its detailed rules and implementation architecture remain open.
 
 ## Agreed loop outline
 

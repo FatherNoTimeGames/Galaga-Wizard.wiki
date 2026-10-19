@@ -59,4 +59,4 @@ The [base shield](Formation-Behavior) absorbs shots and receives their effects a
 
 [Player interaction and discovery](Player-Interaction-and-Discovery) establishes automatic upward fire, direct level-up spell modifications, and persistent learned knowledge. Interactions must work within that control baseline and eventually support discoverable spell combinations without requiring manual component arrangement.
 
-Timed effects pause on offscreen returning enemies, as defined in [Formation behavior](Formation-Behavior); specific equipment effect rules must remain consistent with that policy. No spell construction architecture, implementation architecture, engine, or platform is selected here.
+Timed effects pause on offscreen returning enemies, as defined in [Formation behavior](Formation-Behavior); specific equipment effect rules must remain consistent with that policy. The selected [event-based spell composition model](Spellcrafting) will use these rules; its detailed mechanics and implementation architecture remain open. No engine or platform is selected.
