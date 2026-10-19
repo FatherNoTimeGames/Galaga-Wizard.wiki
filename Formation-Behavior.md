@@ -40,7 +40,11 @@ This is a pause of timed effects on the offscreen enemy, not a pause of its retu
 
 ### Base shield
 
-The bulky enemy's shield physically intercepts shots, protecting the bearer and any allies behind its coverage. The base shield absorbs and takes damage from any shot that hits it; it does not grant nearby allies a defense bonus. The shield is visibly front-facing and oriented toward the player's end of the screen. Exact coverage and collision geometry remain open.
+The bulky enemy's shield physically intercepts shots, protecting the bearer and any allies behind its coverage. The base shield absorbs and takes damage from any shot that hits it; it does not grant nearby allies a defense bonus. The shield is visibly front-facing and oriented down the screen toward the player's end, rather than swiveling to track the player's horizontal position. Exact coverage and collision geometry remain open.
+
+While the bulky enemy holds formation, its shield acts as a breakable frontal barrier. When it leaves its position to attack, it opens a firing lane to enemies behind it. Players can therefore break the obstacle immediately or exploit its departure. Specialized spells must not be mandatory just to overcome the base shield; ordinary shots can damage and break it.
+
+This protection is intended to create formation and timing decisions, not to assume flanking that the horizontal-movement baseline cannot support. Whether the bearer itself needs an exposed phase during its attack remains open for testing.
 
 Breaking the shield permanently removes its protection for the encounter. Shield destruction alone leaves the bulky enemy alive and otherwise functional; it does not require a second movement pattern. The shield does not regenerate or return when the enemy cycles offscreen.
 
@@ -53,7 +57,8 @@ When a shot is absorbed, its attached spell effects apply to the shield itself a
 - What triggers regrouping and how it is telegraphed.
 - How support and protection depend on enemy positions or equipment.
 - Detailed movement, attack timing, durability, equipment, and properties for the four-type testing roster.
-- Exact shield coverage, durability, and material properties; specific effect outcomes, shield-breaking hit resolution, and area-effect handling.
+- Exact shield coverage, durability, material properties, orientation during attacks, and whether its bearer needs an exposed phase; specific effect outcomes, shield-breaking hit resolution, and area-effect handling.
+- Remaining shield-package proposals, including excess damage on the breaking hit, target-bound effect cleanup, equipment-break triggers, and presentation details. These have not been approved.
 - Wave-clear accounting for enemies produced by splitting, combining, or summoning.
 - Whether new external hits or untimed interactions can affect an offscreen returning enemy, and how visibility is determined at screen edges.
 - Which slot a returning enemy uses if its original position has been occupied or the formation has regrouped.
