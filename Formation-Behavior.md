@@ -38,6 +38,14 @@ Timed effects pause only while the enemy is offscreen. Their remaining durations
 
 This is a pause of timed effects on the offscreen enemy, not a pause of its return movement or of combat overall. Rules for new external hits, offscreen projectiles, and other untimed interactions remain open.
 
+### Base shield
+
+The bulky enemy's shield physically intercepts shots, protecting the bearer and any allies behind its coverage. The base shield absorbs and takes damage from any shot that hits it; it does not grant nearby allies a defense bonus. Exact coverage and collision geometry remain open.
+
+Breaking the shield permanently removes its protection for the encounter. Shield destruction alone leaves the bulky enemy alive and otherwise functional; it does not require a second movement pattern. The shield does not regenerate or return when the enemy cycles offscreen.
+
+Shot absorption establishes the base rule. How secondary spell effects, status application, explosions, and future modifiers interact with the shield remains open; no bypass or immunity exception has been approved.
+
 ## Open
 
 - Initial formation entry and assembly, return paths, timer start/reset points, and launch coordination details.
@@ -45,7 +53,7 @@ This is a pause of timed effects on the offscreen enemy, not a pause of its retu
 - What triggers regrouping and how it is telegraphed.
 - How support and protection depend on enemy positions or equipment.
 - Detailed movement, attack timing, durability, equipment, and properties for the four-type testing roster.
-- How protection works: physical interception, support effects, or a mixture.
+- Shield coverage, orientation, durability, and material properties; secondary spell-effect handling and whether any additional protection mechanics are needed.
 - Wave-clear accounting for enemies produced by splitting, combining, or summoning.
 - Whether new external hits or untimed interactions can affect an offscreen returning enemy, and how visibility is determined at screen edges.
 - Which slot a returning enemy uses if its original position has been occupied or the formation has regrouped.
@@ -88,7 +96,7 @@ The selected testing roster consists of four authored types. These are functiona
 | Bulky | Durable body with a destructible shield | Test sustained fire, formation obstruction, and equipment interactions |
 | Shooter | Fires projectiles while holding formation | Apply pressure without vacating its position |
 
-Shield interception, coverage, durability, material properties, and spell interactions remain open. Corrosion, breaking, and bypassing protection are possibilities to investigate, not approved rules. Whether shooters also dive remains open.
+The base shield rules above apply to the bulky enemy. Coverage, durability, material properties, and secondary spell interactions remain open. Corrosion and bypass effects have not been approved. Whether shooters also dive remains open.
 
 Weaving, continuously moving, and spawning enemies remain candidates for later roster expansion rather than requirements for the initial testing set.
 
