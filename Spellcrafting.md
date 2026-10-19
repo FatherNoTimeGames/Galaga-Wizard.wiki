@@ -36,15 +36,29 @@ Upgrades explicitly identify what they modify. Modifications do not silently app
 
 Impact, attachment, damage, equipment break, and death are distinct events. Applying a status does not fabricate a projectile impact. A status can retain source attribution for later effects.
 
-For equipment-break activation, the initial rule listens to equipment destroyed by the originating spell's damage or statuses. A broader “whenever any equipment breaks” capability must be explicit. Exact source identity, shared-contribution credit, and attribution across multiple casts remain open.
+For equipment-break activation, “this spell” initially means one cast and its descendants. A broader capability listening across casts or to any equipment break must be explicit.
+
+### Source identity and attribution
+
+- **Cast:** one automatic firing activation.
+- **Descendants:** deliveries, attachments, statuses, and secondary actions originating from that cast; each retains the cast and spell version.
+- **Spell version:** the wand composition when the cast was created. Level-up changes apply to future casts, not existing projectiles, attachments, or statuses.
+
+The action that actually destroys equipment receives break attribution. Earlier contributors retain their damage attribution but do not each receive a duplicate break event. Simultaneous damage requires stable ordering; the exact tie rule remains open.
 
 ### Resolution principles
 
-Identify the object hit, resolve immediate effects, finalize resulting state changes and destruction, then process resulting events in stable order. Detailed phases and simultaneous-action tie rules remain open. A concrete resolution walkthrough must verify that impact context survives destruction without allowing effects to act on a nonexistent host.
+Identify the object hit, resolve immediate effects, finalize resulting state changes and destruction, then process resulting events in stable order. Detailed phases and simultaneous-action tie rules remain open. The worked baseline below resolves direct damage and destruction before attempting attachment; an impact event can retain context without providing a living host for subsequent attachment.
 
 Repetition requires a lifetime or activation count; branching requires explicit limits. Secondary effects cannot automatically restart their entire ancestry. Limits must be predictable rules rather than behavior silently changing under simulation load. Exact budgets and failure behavior remain open.
 
-Attached delays and intervals follow the existing offscreen timed-effect pause policy, without accumulating missed activations. This timing constraint does not settle attachment lifetime or host-destruction behavior.
+Attached delays and intervals follow the existing offscreen timed-effect pause policy, without accumulating missed activations. Attachment lifetime follows the host-survival rule below.
+
+### Attachment lifetime
+
+An attachment requires a surviving host. If the impact destroys the target, no attachment is created. If the host is destroyed during a pending delay, that payload is cancelled without activating, transferring to the body, or dropping at the former host position.
+
+Host destruction is not implicitly another activation trigger. A spell needs explicit destruction-trigger behavior to activate a payload on that event. This replaces the earlier unapproved suggestion to activate every pending payload on host destruction.
 
 ### Player understanding
 
@@ -53,15 +67,31 @@ Upgrade inspection must explain changes to the player's spell before selection. 
 ## Open
 
 - Exact modifier binding, event vocabulary, ordering phases, and simultaneous-action tie rules.
-- Whether source identity means an individual cast, a persistent spell version, or another explicit scope; credit when several effects contribute to a break.
-- Attachment and delay mechanics, including host destruction and pending payload location.
+- Attachment eligibility, placement, duration, and interaction with explicit destruction-trigger capabilities beyond the host-survival rule.
 - Status payloads, interval activation, branching, multistage effects, their costs, and numerical limits.
-- Inheritance across splitting, equipment destruction, target death, and offscreen travel.
+- Detailed inheritance across splitting and branching; active repeating-payload behavior when its host is destroyed.
 - Concrete player-facing descriptions and feedback.
 - Validation rules for rejecting or bounding recursive event combinations.
 
-The earlier single-activation restriction is not an approved ceiling. Detailed attachment/delay and corrosion/conduction/force packages remain unapproved. Worked examples illustrate desired expressiveness, not approved individual spells.
+The earlier single-activation restriction is not an approved ceiling. Attachment lifetime, delay timing, and the worked baseline below are agreed. Other attachment details and full corrosion/conduction/force packages remain open; additional illustrative spells are not an approved content catalog.
+
+## Testing baseline: delayed corrosion against a shield
+
+Example spell: an upward projectile attaches a pending payload to the object hit. After a short delay, the payload applies corrosion to its host if applicable. This is a single-target example; it does not establish area burst behavior, corrosion stacking, or numerical balance.
+
+| Situation | Resolution |
+| --- | --- |
+| Impact on shield; shield survives direct damage | Shield absorbs the projectile; the payload attaches to the shield |
+| Delay expires with a surviving, applicable host | Apply corrosion to the shield, not automatically to the bearer |
+| Corrosion is inapplicable | Activation produces no corrosion status; earlier direct impact damage still occurred |
+| Impact destroys shield | Shield breaks and projectile remains absorbed; no attachment is created and no excess direct impact damage transfers to the body in this base case |
+| Another action destroys shield during delay | Pending payload is cancelled under the attachment lifetime rule |
+| Enemy travels offscreen | Delay, or the active corrosion duration and damage ticks, pauses and resumes onscreen without catch-up |
+| Corrosion destroys shield | Protection ends permanently; break attribution belongs to the corrosion's originating cast |
+| Later shot hits exposed body | Resolve against the body's properties; destroyed equipment no longer protects it |
+
+Sequence: identify the object hit → resolve direct damage → finalize destruction → attach only to a surviving host → advance delay while onscreen → apply applicable corrosion → retain origin through later damage and destruction.
 
 ## Dependencies
 
-[Formation behavior](Formation-Behavior) establishes shield absorption, effect application to the object hit, retained enemy/equipment damage, and paused timed effects during offscreen return travel. Composition rules must preserve those decisions. Shield bypass, overflow damage, and the fate of a pending attachment when its host breaks remain open. Equipment-break events and source-local listening are established above; the specific upgrade content and detailed attribution remain open.
+[Formation behavior](Formation-Behavior) establishes shield absorption, effect application to the object hit, retained enemy/equipment damage, and paused timed effects during offscreen return travel. Composition rules must preserve those decisions. The shield-breaking impact in the worked baseline is consumed without direct damage overflow. Shield bypass, area effects, explicit destruction-trigger upgrades, and simultaneous-event tie rules remain open.

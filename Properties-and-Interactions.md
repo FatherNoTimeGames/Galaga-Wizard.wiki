@@ -55,7 +55,7 @@ This selects a testing set, not detailed mechanics, numerical balance, or requir
 
 ## Dependencies
 
-The [base shield](Formation-Behavior) absorbs shots and receives their effects according to its own properties. Body damage, overflow from the shield-breaking hit, bypass, and area-effect behavior are not settled by this foundation.
+The [base shield](Formation-Behavior) absorbs shots and receives their effects according to its own properties. The [spell worked baseline](Spellcrafting) resolves the shield-breaking impact without direct damage overflow to the body. Shield bypass and area-effect behavior remain open.
 
 [Player interaction and discovery](Player-Interaction-and-Discovery) establishes automatic upward fire, direct level-up spell modifications, and persistent learned knowledge. Interactions must work within that control baseline and eventually support discoverable spell combinations without requiring manual component arrangement.
 
