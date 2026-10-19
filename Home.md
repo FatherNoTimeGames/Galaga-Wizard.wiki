@@ -1,1 +1,17 @@
-Welcome to the Galaga-Wizard wiki!
+# Galaga Wizard design reference
+
+A solo indie roguelite centered on modular spellcrafting and dismantling coordinated enemy formations through consistent interactions between spells, enemies, and equipment. Systems depth, readable combat, and manageable production scope take priority over content quantity.
+
+The wizard fantasy is a working theme. Engine, platform, presentation, and spell architecture remain open.
+
+## Design pages
+
+- [Player interaction and discovery](Player-Interaction-and-Discovery): confirmed controls, inspection pause, and persistent knowledge; outstanding encounter-loop decisions.
+- [Design maintenance](Design-Maintenance): decision labels and wiki audit tracking.
+
+## Decision labels
+
+- **Confirmed:** explicitly agreed design decisions.
+- **Testing baseline:** provisional mechanics explicitly selected for experimentation.
+- **Open:** unresolved decisions; recommendations are not approvals.
+- **Deferred:** ideas intentionally postponed.
