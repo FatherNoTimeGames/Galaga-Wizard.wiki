@@ -18,7 +18,7 @@ Particular formations may regroup, with clearly telegraphed movement. Immediate 
 
 The initial design uses a small roster of authored enemy types with recognizable default behavior, rather than procedurally generated behavior combinations. Underlying behaviors remain reusable; this does not prescribe a technical architecture.
 
-Each type begins with consistent equipment and properties rather than randomly rolled loadouts. Systemic depth should primarily come from spell interactions with enemies, equipment, and their properties. Specific properties and interaction rules remain open.
+Each type begins with consistent equipment and properties rather than randomly rolled loadouts. Systemic depth should primarily come from spell interactions with enemies, equipment, and their properties. The [interaction foundation](Properties-and-Interactions) separates body and equipment properties; specific properties and detailed mechanics remain open.
 
 ### Attack timing terminology
 
@@ -101,7 +101,7 @@ The selected testing roster consists of four authored types. These are functiona
 | Bulky | Durable body with a destructible shield | Test sustained fire, formation obstruction, and equipment interactions |
 | Shooter | Fires projectiles while holding formation | Apply pressure without vacating its position |
 
-The base shield rules above apply to the bulky enemy. Exact coverage, durability, material properties, and specific spell interaction outcomes remain open. Corrosion and bypass effects have not been approved. Whether shooters also dive remains open.
+The base shield rules above apply to the bulky enemy. Exact coverage, durability, material properties, and specific spell interaction outcomes remain open. Corrosion is part of the [initial interaction testing set](Properties-and-Interactions), but its shield mechanics and any bypass effects remain open. Whether shooters also dive remains open.
 
 Weaving, continuously moving, and spawning enemies remain candidates for later roster expansion rather than requirements for the initial testing set.
 
@@ -115,6 +115,6 @@ An endless mode may be considered after the main game reaches a 1.0 baseline. It
 
 ## Dependencies
 
-The initial [player interaction baseline](Player-Interaction-and-Discovery) uses horizontal movement at the bottom of the screen and automatic upward fire. Formation layouts and movement must create exploitable firing lanes without requiring flanking or manual targeting. Spell interactions should offer different ways to dismantle the same formation; specific interaction rules remain undecided.
+The initial [player interaction baseline](Player-Interaction-and-Discovery) uses horizontal movement at the bottom of the screen and automatic upward fire. Formation layouts and movement must create exploitable firing lanes without requiring flanking or manual targeting. Spell interactions should offer different ways to dismantle the same formation; the [shared interaction foundation](Properties-and-Interactions) is established, while detailed mechanics remain open.
 
 Returning attackers must be reconciled with persistent gaps and any exceptional regrouping. Protection and repositioning behaviors must respect persistent gaps as the default; exceptions require readable telegraphing. Spawn and transformation behavior must be reconciled with distinct, clearable waves. Timed-effect rules must preserve visible damage-over-time deaths across return travel. Equipment-derived behavior and status effects must remain consistent with the eventual spell interaction rules and discovery system.
