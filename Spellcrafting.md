@@ -75,6 +75,27 @@ Upgrade inspection must explain changes to the player's spell before selection. 
 
 The earlier single-activation restriction is not an approved ceiling. Attachment lifetime, delay timing, and the worked baseline below are agreed. Other attachment details and full corrosion/conduction/force packages remain open; additional illustrative spells are not an approved content catalog.
 
+## Discussion log: unconfirmed proposals
+
+Requested record of discussed possibilities, not approved mechanics or a production checklist. Confirmed rules above and the agreed worked baseline below take precedence. Resume design with overall wand structure before resolving these details.
+
+| Topic | Discussed proposal | Still unresolved |
+| --- | --- | --- |
+| Wand structure | Standard wand fires automatically at an interval; modifications can change its behavior | Modification categories or slots, capacity, binding, replacement, and cadence rules |
+| Repetition | Repeat an action at intervals for a finite lifetime or count | Concrete repetition behavior, resource costs, and limits; finite bounds are already a confirmed requirement |
+| Repeating host destruction | Stop future activations but allow already-created independent effects to finish | Active emitter cleanup and what counts as independent; pending delayed attachments already cancel on host destruction |
+| Branching | Create child deliveries with explicit inheritance and finite depth | What children inherit, whether and how branching repeats, counts and budgets; scope must already be explicit |
+| Corrosion | Timed damage to applicable objects; reapplication refreshes duration instead of unlimited stacking | Stacking, ownership when refreshed by another cast, duration, and damage rules |
+| Conduction | Spread between nearby conductive objects; each object affected at most once per discharge, with a transfer limit | Contact versus proximity versus links, eligibility, range, ordering, and transfer limits |
+| Force | Directional impulse; hitting attached gear can move its bearer | Direction, resistance, equipment coupling, and displacement limits |
+| Formation recovery | Displaced survivors return to their assigned positions | Recovery timing and behavior; destruction gaps already persist by default |
+| First shield material | Conductive and corrodible | Actual material properties and interaction outcomes |
+| Area payloads | Delayed corrosion bursts, electrical discharges, force bursts | Area coverage, target selection, shield obstruction, and action ordering |
+| Worked combinations beyond the agreed example | Repeating attached electrical emitter; corrosion-caused break activating force | Upgrade availability and detailed behavior; illustrative examples are not approved spells |
+| Spell resources and safeguards | Explicit lifetimes, activation counts, branching limits, and bounded execution | Resource model, numerical limits, and behavior when a permitted spell reaches a limit |
+
+Do not revive superseded suggestions as open alternatives without explicitly proposing a change: single-activation-only is not an approved system ceiling; pending attachments do not automatically activate when their host breaks.
+
 ## Testing baseline: delayed corrosion against a shield
 
 Example spell: an upward projectile attaches a pending payload to the object hit. After a short delay, the payload applies corrosion to its host if applicable. This is a single-target example; it does not establish area burst behavior, corrosion stacking, or numerical balance.

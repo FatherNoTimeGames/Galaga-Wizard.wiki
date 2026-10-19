@@ -9,7 +9,7 @@ The wizard fantasy is a working theme. Event-based spell composition is selected
 - [Player interaction and discovery](Player-Interaction-and-Discovery): controls, horizontal movement and upward-fire baseline, direct level-up spell modifications and wand progression direction, inspection pause, and persistent knowledge.
 - [Formation behavior](Formation-Behavior): distinct waves, persistent gaps, four-type enemy testing roster, consistent properties, coordinated repeating attacks, and scope boundaries.
 - [Properties and interactions](Properties-and-Interactions): shared rules, separate body/equipment properties, propagation, and the initial interaction set.
-- [Spellcrafting](Spellcrafting): event-based composition direction and outstanding composition rules.
+- [Spellcrafting](Spellcrafting): event-based composition, agreed worked example, and a clearly marked unconfirmed discussion log.
 - [Design maintenance](Design-Maintenance): decision labels and wiki audit tracking.
 
 ## Decision labels
