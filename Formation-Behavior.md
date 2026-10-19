@@ -12,11 +12,30 @@ Survivors preserve gaps by default. Removing enemies therefore creates lasting o
 
 Particular formations may regroup, with clearly telegraphed movement. Immediate universal gap closing is not the default. Regrouping must remain readable and give the player an opportunity to respond.
 
-### Modular enemy behaviors
+### Authored enemy types and consistent properties
 
-Behaviors are modular and combinable, rather than permanently tied to specific enemy types. An individual enemy can possess multiple behaviors. Equipment or modifiers can add or alter behaviors, supporting procedural variety and interactions with spellcrafting.
+The initial design uses a small roster of authored enemy types with recognizable default behavior, rather than procedurally generated behavior combinations. Underlying behaviors remain reusable; this does not prescribe a technical architecture.
 
-The agreed design repertoire is:
+Each type begins with consistent equipment and properties rather than randomly rolled loadouts. Systemic depth should primarily come from spell interactions with enemies, equipment, and their properties. Specific properties and interaction rules remain open.
+
+### Attack timing terminology
+
+Waiting time before advancing toward the player's end of the screen is distinct from advancement speed. A fast enemy can create pressure by waiting less, without necessarily traveling faster. Exact timer start points, repeat timing, and formation coordination remain open. This is a design distinction, not a verified claim about all enemies in the Galaga series.
+
+## Open
+
+- Formation entry and assembly, and when movement or attack behaviors activate, including dives.
+- Whether and how particular authored enemy types exploit gaps. The player raised this possibility; no specific gap-seeking behavior has been approved.
+- What triggers regrouping and how it is telegraphed.
+- How support and protection depend on enemy positions or equipment.
+- The initial roster and each type's default movement, attack timing, durability, equipment, and properties.
+- How protection works: physical interception, support effects, or a mixture.
+- Exact wave-clear rules, including temporarily offscreen enemies and enemies produced by splitting, combining, or summoning.
+- Limits on spawning, combining, and reaction chains so waves remain clearable and simulation stays bounded.
+
+### Candidate behavior repertoire
+
+The earlier list remains a source of possibilities for authored enemies, equipment, and spell interactions. It no longer establishes procedural enemy generation or commits every item to production. It was supplied as an inspiration list; its Galaga provenance has not been verified.
 
 1. Move directly toward the player.
 2. Move in a weaving or zigzag pattern.
@@ -34,20 +53,13 @@ The agreed design repertoire is:
 14. Apply status effects such as burning, freezing, or corrosion.
 15. Periodically summon additional enemies.
 
-This establishes a repertoire and composition principle, not a requirement to implement all behaviors in the first prototype. Individual mechanics, compatibility rules, and prototype selection remain open. Modularity does not establish a particular technical architecture.
+## Testing baseline
 
-## Open
-
-- Formation entry and assembly, and when movement or attack behaviors activate, including dives.
-- Whether and how particular behavior combinations exploit gaps. The player raised this possibility; no specific gap-seeking behavior has been approved.
-- What triggers regrouping and how it is telegraphed.
-- How support and protection depend on enemy positions or equipment.
-- How conflicting movement behaviors are resolved and how combinations remain readable.
-- How protection works: physical interception, support effects, or a mixture.
-- Exact wave-clear rules, including temporarily offscreen enemies and enemies produced by splitting, combining, or summoning.
-- Limits on spawning, combining, and reaction chains so waves remain clearable and simulation stays bounded.
+For comparing regular and fast enemies, use a shorter wait before advancing as the fast enemy's distinguishing feature. Higher travel speed is not implied. Neither the full roster nor numerical timing has been selected.
 
 ## Deferred
+
+Procedurally generated enemy behavior combinations and randomly rolled equipment/property variants are deferred.
 
 An endless mode may be considered after the main game reaches a 1.0 baseline. It is not part of the current scope or a committed post-release feature.
 
