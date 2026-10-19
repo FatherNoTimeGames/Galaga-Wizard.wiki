@@ -14,6 +14,12 @@ Interactions follow shared rules across spells, bodies, and equipment rather tha
 
 Examples explain the distinctions, not a finalized property catalog or approved fire/frost mechanics.
 
+### Applicability across targets
+
+Every effect should interact with applicable enemies and equipment according to their properties. Effects are not restricted to equipment or bodies solely because of which category the target belongs to. Applicability still matters: this does not make every effect work identically on every material or automatically transfer effects between equipment and its bearer.
+
+Specific outcomes for corrosion, conduction, force, and future effects remain to be designed. Earlier equipment-focused illustrations do not exclude applicable bodies.
+
 ### Separate bodies and equipment
 
 Bodies and equipment have their own properties. A conductive shield does not automatically make its bearer conductive. An effect applied to equipment does not automatically apply to the body; any transfer requires an explicit interaction rule.
