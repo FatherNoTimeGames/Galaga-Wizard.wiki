@@ -7,7 +7,7 @@ The wizard fantasy is a working theme. Engine, platform, presentation, and spell
 ## Design pages
 
 - [Player interaction and discovery](Player-Interaction-and-Discovery): controls, horizontal movement and upward-fire baseline, direct level-up spell modifications and wand progression direction, inspection pause, and persistent knowledge.
-- [Formation behavior](Formation-Behavior): distinct waves, persistent gaps, regrouping exceptions, and scope boundaries.
+- [Formation behavior](Formation-Behavior): distinct waves, persistent gaps, modular enemy behavior repertoire, and scope boundaries.
 - [Design maintenance](Design-Maintenance): decision labels and wiki audit tracking.
 
 ## Decision labels
