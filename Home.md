@@ -6,7 +6,7 @@ The wizard fantasy is a working theme. Engine, platform, presentation, and spell
 
 ## Design pages
 
-- [Player interaction and discovery](Player-Interaction-and-Discovery): controls, horizontal movement baseline, level-up and wand progression direction, inspection pause, and persistent knowledge.
+- [Player interaction and discovery](Player-Interaction-and-Discovery): controls, horizontal movement and upward-fire baseline, direct level-up spell modifications and wand progression direction, inspection pause, and persistent knowledge.
 - [Design maintenance](Design-Maintenance): decision labels and wiki audit tracking.
 
 ## Decision labels

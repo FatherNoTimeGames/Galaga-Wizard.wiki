@@ -4,15 +4,15 @@
 
 ### Live combat
 
-The player manually positions their character and selects targets. Basic casting is automatic.
+The player manually positions their character. Basic casting is automatic. The initial upward-fire baseline below supersedes the earlier manual target-selection direction.
 
-The design centers on exploiting relationships within enemy formations through spell interactions. Target selection controls and automatic casting behavior remain open.
+The design centers on exploiting relationships within enemy formations through spell interactions. If targeting behavior is introduced later, it must be a base capability rather than something unlocked through particular wands or upgrades. Whether to introduce targeting remains undecided.
 
 ### Run upgrades and wands
 
-During a run, leveling up presents three upgrade options. This is the chosen cadence for spell changes, inspired by Vampire Survivors. Freeform spell editing between encounters has not been adopted.
+During a run, leveling up presents three upgrade options. This is the chosen cadence for spell changes, inspired by Vampire Survivors. Level-up choices directly apply structural spell modifications rather than awarding components for manual arrangement. Choices should visibly develop spell behavior, rather than consist mostly of damage and cooldown bonuses. Freeform spell editing between encounters has not been adopted.
 
-Players unlock wands with different base behaviors throughout the game. In-combat upgrades modify those behaviors. The scope of wand unlock persistence, acquisition and switching rules, upgrade structure, and whether upgrade selection pauses combat remain open.
+Players unlock wands with different base behaviors throughout the game. In-combat upgrades modify those behaviors. The scope of wand unlock persistence, acquisition and switching rules, upgrade compatibility and composition, and whether upgrade selection pauses combat remain open.
 
 ### Encyclopedia and inspection pause
 
@@ -26,19 +26,17 @@ Discovered knowledge persists between runs. Enemy entries unlock on sight; inter
 
 ## Testing baseline
 
-Keep the initial gameplay loop close to Galaga: the player moves left and right at the bottom of the screen. Manual positioning therefore means horizontal movement for this baseline.
+Keep the initial gameplay loop close to Galaga: the player moves left and right at the bottom of the screen. Manual positioning therefore means horizontal movement for this baseline. Basic casting fires upward; there is no target selection in the initial baseline.
 
 ## Deferred
 
-Vertical player movement is reserved for later testing. It is not part of the initial baseline.
+Vertical player movement is reserved for later testing. Targeting behavior is outside the initial baseline; any later introduction must follow the base-capability requirement above.
 
 ## Open
 
 - How the bottom movement band and enemy diving paths interact.
-- How target selection works, including behavior when a selected target becomes unavailable.
-- What automatic basic casting does when no valid target is selected.
 - Whether players have additional live combat actions, such as spell switching or deliberate spell activation.
-- What the three level-up options offer and how they modify a wand or its spell.
+- How structural upgrades combine, which are compatible with each wand, and how the resulting spell is explained to the player.
 - Whether level-up selection pauses combat; this is distinct from encyclopedia inspection.
 - Whether wand unlocks persist between runs, and how wands are acquired, equipped, or switched.
 - Which information is available initially, how much an enemy sighting reveals, and how witnessed interactions are explained.
@@ -48,6 +46,6 @@ No numerical balance, input scheme, platform, engine, or spell construction arch
 
 ## Dependencies
 
-Formation behavior must provide readable opportunities for horizontal alignment and target selection; the initial design cannot rely on free movement around formations or flanking. Level-up choices must provide meaningful spell development within the wand base behaviors, without assuming a particular component architecture. Spellcrafting must support useful automatic casting without requiring continuous manual cast input. Discovery presentation must help players connect observed outcomes to consistent interaction rules. These are design requirements to develop further, not a settled implementation.
+Formation behavior must provide readable opportunities for horizontal firing-lane alignment and exploitable openings; the initial design cannot rely on free movement around formations or flanking. Level-up choices must provide meaningful spell development within the wand base behaviors, without assuming a particular component architecture. Spellcrafting must support useful automatic casting without requiring continuous manual cast input. Discovery presentation must help players connect observed outcomes to consistent interaction rules. These are design requirements to develop further, not a settled implementation.
 
 See [Home](Home) for project direction and [Design maintenance](Design-Maintenance) for documentation rules.
