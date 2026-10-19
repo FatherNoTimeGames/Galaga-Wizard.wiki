@@ -44,7 +44,7 @@ This is a pause of timed effects on the offscreen enemy, not a pause of its retu
 - Whether and how particular authored enemy types exploit gaps. The player raised this possibility; no specific gap-seeking behavior has been approved.
 - What triggers regrouping and how it is telegraphed.
 - How support and protection depend on enemy positions or equipment.
-- The initial roster and each type's default movement, attack timing, durability, equipment, and properties.
+- Detailed movement, attack timing, durability, equipment, and properties for the four-type testing roster.
 - How protection works: physical interception, support effects, or a mixture.
 - Wave-clear accounting for enemies produced by splitting, combining, or summoning.
 - Whether new external hits or untimed interactions can affect an offscreen returning enemy, and how visibility is determined at screen edges.
@@ -73,9 +73,24 @@ The earlier list remains a source of possibilities for authored enemies, equipme
 
 ## Testing baseline
 
-For comparing regular and fast enemies, use a shorter wait before advancing as the fast enemy's distinguishing feature. Higher travel speed is not implied. Neither the full roster nor numerical timing has been selected.
+For comparing regular enemies and early attackers (previously called “fast”), use a shorter wait before advancing as the early attacker's distinguishing feature. Higher travel speed is not implied. Numerical timing remains open; the initial testing roster is defined below.
 
 For returning attacks, use an exit below the player's side of the screen followed by reentry from the top and return to formation. This captures the player's proposed Galaga-like loop; exact paths and timings remain to be tested. It is not a claim that every Galaga attack uses this route.
+
+### Initial enemy roster
+
+The selected testing roster consists of four authored types. These are functional labels rather than finalized fiction or visual designs.
+
+| Type | Defining behavior | Design purpose |
+| --- | --- | --- |
+| Regular | Standard wait followed by a straightforward dive | Establish the combat rhythm |
+| Early attacker | Shorter wait before diving; higher travel speed is not implied | Apply earlier pressure |
+| Bulky | Durable body with a destructible shield | Test sustained fire, formation obstruction, and equipment interactions |
+| Shooter | Fires projectiles while holding formation | Apply pressure without vacating its position |
+
+Shield interception, coverage, durability, material properties, and spell interactions remain open. Corrosion, breaking, and bypassing protection are possibilities to investigate, not approved rules. Whether shooters also dive remains open.
+
+Weaving, continuously moving, and spawning enemies remain candidates for later roster expansion rather than requirements for the initial testing set.
 
 ## Deferred
 
