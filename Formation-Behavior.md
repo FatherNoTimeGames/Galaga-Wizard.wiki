@@ -20,17 +20,25 @@ Each type begins with consistent equipment and properties rather than randomly r
 
 ### Attack timing terminology
 
-Waiting time before advancing toward the player's end of the screen is distinct from advancement speed. A fast enemy can create pressure by waiting less, without necessarily traveling faster. Exact timer start points, repeat timing, and formation coordination remain open. This is a design distinction, not a verified claim about all enemies in the Galaga series.
+Waiting time before advancing toward the player's end of the screen is distinct from advancement speed. A fast enemy can create pressure by waiting less, without necessarily traveling faster. Exact timer start points and repeat timing remain open; coordination follows the rule below. This is a design distinction, not a verified claim about all enemies in the Galaga series.
+
+### Repeating attacks and coordinated launches
+
+Surviving attackers return to formation and can attack again. Attacks therefore temporarily change formation occupancy rather than permanently removing surviving attackers from the encounter.
+
+Individual enemies become ready according to their attack delay. The formation coordinates launches among ready enemies, allowing deliberate pairs or sequences while retaining type-specific readiness. Readiness does not automatically force an immediate independent launch. Exact coordination rules and simultaneous attacker limits remain open.
 
 ## Open
 
-- Formation entry and assembly, and when movement or attack behaviors activate, including dives.
+- Initial formation entry and assembly, return paths, timer start/reset points, and launch coordination details.
 - Whether and how particular authored enemy types exploit gaps. The player raised this possibility; no specific gap-seeking behavior has been approved.
 - What triggers regrouping and how it is telegraphed.
 - How support and protection depend on enemy positions or equipment.
 - The initial roster and each type's default movement, attack timing, durability, equipment, and properties.
 - How protection works: physical interception, support effects, or a mixture.
 - Exact wave-clear rules, including temporarily offscreen enemies and enemies produced by splitting, combining, or summoning.
+- Whether enemy health, equipment changes, and status effects persist or advance during offscreen travel.
+- Which slot a returning enemy uses if its original position has been occupied or the formation has regrouped.
 - Limits on spawning, combining, and reaction chains so waves remain clearable and simulation stays bounded.
 
 ### Candidate behavior repertoire
@@ -57,6 +65,8 @@ The earlier list remains a source of possibilities for authored enemies, equipme
 
 For comparing regular and fast enemies, use a shorter wait before advancing as the fast enemy's distinguishing feature. Higher travel speed is not implied. Neither the full roster nor numerical timing has been selected.
 
+For returning attacks, use an exit below the player's side of the screen followed by reentry from the top and return to formation. This captures the player's proposed Galaga-like loop; exact paths and timings remain to be tested. It is not a claim that every Galaga attack uses this route.
+
 ## Deferred
 
 Procedurally generated enemy behavior combinations and randomly rolled equipment/property variants are deferred.
@@ -67,4 +77,4 @@ An endless mode may be considered after the main game reaches a 1.0 baseline. It
 
 The initial [player interaction baseline](Player-Interaction-and-Discovery) uses horizontal movement at the bottom of the screen and automatic upward fire. Formation layouts and movement must create exploitable firing lanes without requiring flanking or manual targeting. Spell interactions should offer different ways to dismantle the same formation; specific interaction rules remain undecided.
 
-Protection and repositioning behaviors must respect persistent gaps as the default; exceptions require readable telegraphing. Spawn and transformation behavior must be reconciled with distinct, clearable waves. Equipment-derived behavior and status effects must remain consistent with the eventual spell interaction rules and discovery system.
+Returning attackers must be reconciled with persistent gaps and any exceptional regrouping. Protection and repositioning behaviors must respect persistent gaps as the default; exceptions require readable telegraphing. Spawn and transformation behavior must be reconciled with distinct, clearable waves. Equipment-derived behavior and status effects must remain consistent with the eventual spell interaction rules and discovery system.
