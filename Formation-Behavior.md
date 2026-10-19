@@ -6,6 +6,8 @@
 
 Encounters use distinct waves that must be cleared before the next wave begins, rather than continuous formation arrivals. This supports readable formation relationships and evaluation of each encounter.
 
+Offscreen returning enemies remain living members of the current wave and count toward its completion. Leaving the screen does not clear an enemy or allow the next wave to begin.
+
 ### Gaps and regrouping
 
 Survivors preserve gaps by default. Removing enemies therefore creates lasting openings that the player can exploit with horizontal alignment and upward fire.
@@ -28,6 +30,14 @@ Surviving attackers return to formation and can attack again. Attacks therefore 
 
 Individual enemies become ready according to their attack delay. The formation coordinates launches among ready enemies, allowing deliberate pairs or sequences while retaining type-specific readiness. Readiness does not automatically force an immediate independent launch. Exact coordination rules and simultaneous attacker limits remain open.
 
+### State retained during return
+
+Returning enemies retain damage, equipment changes, and applied status effects. Returning does not heal them or restore equipment.
+
+Timed effects pause only while the enemy is offscreen. Their remaining durations and periodic effect progression, including damage over time, resume when the enemy is back onscreen. Offscreen travel does not consume those durations or accumulate missed damage ticks for a catch-up burst. The intent is that an enemy dying from continuous damage does so visibly onscreen.
+
+This is a pause of timed effects on the offscreen enemy, not a pause of its return movement or of combat overall. Rules for new external hits, offscreen projectiles, and other untimed interactions remain open.
+
 ## Open
 
 - Initial formation entry and assembly, return paths, timer start/reset points, and launch coordination details.
@@ -36,8 +46,8 @@ Individual enemies become ready according to their attack delay. The formation c
 - How support and protection depend on enemy positions or equipment.
 - The initial roster and each type's default movement, attack timing, durability, equipment, and properties.
 - How protection works: physical interception, support effects, or a mixture.
-- Exact wave-clear rules, including temporarily offscreen enemies and enemies produced by splitting, combining, or summoning.
-- Whether enemy health, equipment changes, and status effects persist or advance during offscreen travel.
+- Wave-clear accounting for enemies produced by splitting, combining, or summoning.
+- Whether new external hits or untimed interactions can affect an offscreen returning enemy, and how visibility is determined at screen edges.
 - Which slot a returning enemy uses if its original position has been occupied or the formation has regrouped.
 - Limits on spawning, combining, and reaction chains so waves remain clearable and simulation stays bounded.
 
@@ -77,4 +87,4 @@ An endless mode may be considered after the main game reaches a 1.0 baseline. It
 
 The initial [player interaction baseline](Player-Interaction-and-Discovery) uses horizontal movement at the bottom of the screen and automatic upward fire. Formation layouts and movement must create exploitable firing lanes without requiring flanking or manual targeting. Spell interactions should offer different ways to dismantle the same formation; specific interaction rules remain undecided.
 
-Returning attackers must be reconciled with persistent gaps and any exceptional regrouping. Protection and repositioning behaviors must respect persistent gaps as the default; exceptions require readable telegraphing. Spawn and transformation behavior must be reconciled with distinct, clearable waves. Equipment-derived behavior and status effects must remain consistent with the eventual spell interaction rules and discovery system.
+Returning attackers must be reconciled with persistent gaps and any exceptional regrouping. Protection and repositioning behaviors must respect persistent gaps as the default; exceptions require readable telegraphing. Spawn and transformation behavior must be reconciled with distinct, clearable waves. Timed-effect rules must preserve visible damage-over-time deaths across return travel. Equipment-derived behavior and status effects must remain consistent with the eventual spell interaction rules and discovery system.
