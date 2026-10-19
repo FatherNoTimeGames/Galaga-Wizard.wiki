@@ -4,13 +4,15 @@
 
 Read relevant wiki pages and repository documentation before proposing changes. Discuss a complete subject or page section at a time, presenting related recommendations together; do not restrict collaboration to two incremental questions per turn. Distinguish proposals from approved decisions. Document completed agreements with focused commits; keep unresolved proposals in discussion rather than publishing speculative rules. Update directly affected pages together.
 
+On every design pass, including proposals before publication, check the affected rules against current decisions, terminology, examples, and dependent systems. Check event scope and ordering, object lifetime, timing, discovery, and player-control constraints where relevant. Keep a single authoritative home for each rule and link to it. Record unresolved ambiguity as open rather than inventing an answer. Correct safe editorial inconsistencies; bring substantive conflicts to the user before changing a confirmed decision. State the check result and any material unresolved issues when reporting the pass.
+
 After every design documentation commit, review its changes, affected system dependencies, and consistency with confirmed decisions. Correct contradictions or omissions. After every 10 design documentation commits, audit the complete wiki for consistency, terminology, relationships, duplication, outdated material, open questions, deferred features, and scope creep. Correct safe editorial issues; bring substantive design conflicts to the user.
 
 ## Audit tracking
 
 - Counting scope: design documentation commits starting with the first agreed-concept documentation commit. The pre-existing initial welcome-page commit is excluded.
-- Total design documentation commits: **16**.
-- Commits since the last full audit: **6** (last audit completed with commit 10).
+- Total design documentation commits: **17**.
+- Commits since the last full audit: **7** (last audit completed with commit 10).
 - Next full audit due at design documentation commit: **20**.
 - Full audits completed: **1**.
 

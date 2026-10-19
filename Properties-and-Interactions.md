@@ -50,7 +50,7 @@ This selects a testing set, not detailed mechanics, numerical balance, or requir
 - Corrosion application, duration, stacking, and equipment damage rules.
 - Conduction connectivity, target eligibility, propagation order, and limits.
 - Force direction, resistance, how moving equipment affects its bearer, and return to formation after displacement.
-- Effect ordering, simultaneous destruction, secondary reactions, and bounded chain resolution.
+- Detailed effect ordering, simultaneous destruction, and secondary reaction limits within the [spell composition contract](Spellcrafting).
 - How interaction results and discovered rules are presented.
 
 ## Dependencies

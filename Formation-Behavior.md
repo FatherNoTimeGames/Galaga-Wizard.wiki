@@ -58,7 +58,7 @@ When a shot is absorbed, its attached spell effects apply to the shield itself a
 - How support and protection depend on enemy positions or equipment.
 - Detailed movement, attack timing, durability, equipment, and properties for the four-type testing roster.
 - Exact shield coverage, durability, material properties, orientation during attacks, and whether its bearer needs an exposed phase; specific effect outcomes, shield-breaking hit resolution, and area-effect handling.
-- Remaining shield-package proposals, including excess damage on the breaking hit, target-bound effect cleanup, equipment-break triggers, and presentation details. These have not been approved.
+- Remaining shield-package proposals, including excess damage on the breaking hit, target-bound effect cleanup, and presentation details. These have not been approved. Equipment-break event listening is covered by [Spellcrafting](Spellcrafting); specific trigger upgrades remain open.
 - Wave-clear accounting for enemies produced by splitting, combining, or summoning.
 - Whether new external hits or untimed interactions can affect an offscreen returning enemy, and how visibility is determined at screen edges.
 - Which slot a returning enemy uses if its original position has been occupied or the formation has regrouped.
