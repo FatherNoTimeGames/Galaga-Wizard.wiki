@@ -12,7 +12,9 @@ The design centers on exploiting relationships within enemy formations through s
 
 During a run, leveling up presents three upgrade options. This is the chosen cadence for spell changes, inspired by Vampire Survivors. Level-up choices directly apply structural spell modifications rather than awarding components for manual arrangement. Choices should visibly develop spell behavior, rather than consist mostly of damage and cooldown bonuses. Freeform spell editing between encounters has not been adopted.
 
-Players unlock wands with different base behaviors throughout the game. In-combat upgrades modify those behaviors. The scope of wand unlock persistence, acquisition and switching rules, upgrade compatibility and composition, and whether upgrade selection pauses combat remain open.
+Each run starts with one selected wand. Additional wand types unlock persistently for selection in future runs. Wands have different base behaviors, which in-combat upgrades modify. The initial prototype uses one wand per run rather than multiple active wands.
+
+Level-up selection pauses combat. During this pause, the player may choose an upgrade but cannot move or issue other combat commands. This is a distinct interface from encyclopedia inspection, which allows no gameplay commands.
 
 ### Encyclopedia and inspection pause
 
@@ -28,6 +30,8 @@ Discovered knowledge persists between runs. Enemy entries unlock on sight; inter
 
 Keep the initial gameplay loop close to Galaga: the player moves left and right at the bottom of the screen. Manual positioning therefore means horizontal movement for this baseline. Basic casting fires upward; there is no target selection in the initial baseline.
 
+End-of-run rewards are the provisional direction for unlocking additional wand types. The player described this as likely; exact reward conditions and timing are not confirmed.
+
 ## Deferred
 
 Vertical player movement is reserved for later testing. Targeting behavior is outside the initial baseline; any later introduction must follow the base-capability requirement above.
@@ -35,14 +39,17 @@ Vertical player movement is reserved for later testing. Targeting behavior is ou
 ## Open
 
 - How the bottom movement band and enemy diving paths interact.
-- Whether players have additional live combat actions, such as spell switching or deliberate spell activation.
+- Whether players have additional live combat actions, such as deliberate spell activation.
 - How structural upgrades combine, which are compatible with each wand, and how the resulting spell is explained to the player.
-- Whether level-up selection pauses combat; this is distinct from encyclopedia inspection.
-- Whether wand unlocks persist between runs, and how wands are acquired, equipped, or switched.
+- Wand unlock criteria, the starting-wand selection interface, and whether any later design should allow replacing the wand during a run.
 - Which information is available initially, how much an enemy sighting reveals, and how witnessed interactions are explained.
-- Whether the encyclopedia is the only way to pause combat.
+- Whether any pause interfaces beyond encyclopedia inspection and level-up selection are needed.
 
 No numerical balance, input scheme, platform, engine, or spell construction architecture is established by these decisions.
+
+## Agreed loop outline
+
+Select a starting wand from unlocked types → fight formations using horizontal movement and automatic upward fire → on leveling, pause and choose one of three direct spell upgrades → resume combat. Encyclopedia inspection is available as a separate full pause, with knowledge retained between runs. Run-ending conditions and reward details remain open.
 
 ## Dependencies
 
