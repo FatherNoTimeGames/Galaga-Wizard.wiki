@@ -49,10 +49,10 @@ No numerical balance, input scheme, platform, engine, or spell construction arch
 
 ## Agreed loop outline
 
-Select a starting wand from unlocked types → fight formations using horizontal movement and automatic upward fire → on leveling, pause and choose one of three direct spell upgrades → resume combat. Encyclopedia inspection is available as a separate full pause, with knowledge retained between runs. Run-ending conditions and reward details remain open.
+Select a starting wand from unlocked types → fight distinct, clearable [formation waves](Formation-Behavior) using horizontal movement and automatic upward fire → on leveling, pause and choose one of three direct spell upgrades → resume combat. Encyclopedia inspection is available as a separate full pause, with knowledge retained between runs. Run-ending conditions and reward details remain open.
 
 ## Dependencies
 
-Formation behavior must provide readable opportunities for horizontal firing-lane alignment and exploitable openings; the initial design cannot rely on free movement around formations or flanking. Level-up choices must provide meaningful spell development within the wand base behaviors, without assuming a particular component architecture. Spellcrafting must support useful automatic casting without requiring continuous manual cast input. Discovery presentation must help players connect observed outcomes to consistent interaction rules. These are design requirements to develop further, not a settled implementation.
+[Formation behavior](Formation-Behavior) must provide readable opportunities for horizontal firing-lane alignment and exploitable openings; the initial design cannot rely on free movement around formations or flanking. Level-up choices must provide meaningful spell development within the wand base behaviors, without assuming a particular component architecture. Spellcrafting must support useful automatic casting without requiring continuous manual cast input. Discovery presentation must help players connect observed outcomes to consistent interaction rules. These are design requirements to develop further, not a settled implementation.
 
 See [Home](Home) for project direction and [Design maintenance](Design-Maintenance) for documentation rules.
