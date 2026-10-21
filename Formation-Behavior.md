@@ -2,6 +2,10 @@
 
 ## Confirmed
 
+### Domain context
+
+The chosen [summoning domain](Narrative-and-Domains) determines the available enemy pool, formations, and creature properties for a run. Domain diversity must preserve recognizable authored types and reusable underlying behaviors. It does not approve procedural behavior generation or expand the four-type testing roster into a finalized catalog for every domain. Initial combat is deliberately summoned by the protagonist; the later external threat is a narrative development whose combat integration remains open.
+
 ### Distinct waves
 
 Encounters use distinct waves that must be cleared before the next wave begins, rather than continuous formation arrivals. This supports readable formation relationships and evaluation of each encounter.

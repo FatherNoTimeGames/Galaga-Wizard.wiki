@@ -2,6 +2,10 @@
 
 ## Confirmed
 
+### Domain diversity
+
+Earth, Water, Fire, and Air [domains](Narrative-and-Domains) have distinct ecologies, creatures, and material properties. Specific property assignments remain open. Domain labels do not replace the shared property rules with blanket elemental bonuses, resistances, or spell restrictions.
+
 ### Shared interaction model
 
 Interactions follow shared rules across spells, bodies, and equipment rather than individually authored spell/enemy combinations or conventional elemental damage bonuses alone.

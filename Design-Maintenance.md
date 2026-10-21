@@ -11,10 +11,10 @@ After every design documentation commit, review its changes, affected system dep
 ## Audit tracking
 
 - Counting scope: design documentation commits starting with the first agreed-concept documentation commit. The pre-existing initial welcome-page commit is excluded.
-- Total design documentation commits: **19**.
-- Commits since the last full audit: **9** (last audit completed with commit 10).
-- Next full audit due at design documentation commit: **20**.
-- Full audits completed: **1**.
+- Total design documentation commits: **20**.
+- Commits since the last full audit: **0** (audit completed with commit 20).
+- Next full audit due at design documentation commit: **30**.
+- Full audits completed: **2**.
 
 Increment these counts in each design documentation commit. Record a completed full audit here when due. Git history supplies the corresponding commit identities; do not depend on conversation memory.
 
@@ -28,3 +28,15 @@ Reviewed all four wiki pages and the repository README against confirmed decisio
 - **Open and deferred work:** shield rules, formation protection, return-slot handling, timer coordination, spell composition, player damage/failure rules, and run-ending/reward details remain unresolved. Generated enemy variants, vertical movement, targeting, and potential post-1.0 endless mode retain their existing status.
 - **Scope:** the four-type roster is a testing baseline. No numerical balance, engine, platform, implementation architecture, or additional enemy catalog was approved. Later enemy candidates are not prototype requirements.
 - **Substantive design conflicts:** none identified. No confirmed decision was changed by the audit.
+
+## Full audit 2 — design documentation commit 20
+
+Reviewed all seven current wiki pages, repository documentation, Git history, and the narrative/domain update against the established design.
+
+- **Premise and terminology:** replaced the outdated provisional wizard-theme statement with the established Domain Wizard premise. Domain Wizard denotes the caretaker role; Earth, Water, Fire, and Air describe the four primary source domains, not player classes. The protagonist receives a new, resource-rich, fauna-free domain. All domains begin without fauna; their later creature populations reflect stewardship, so these facts do not conflict.
+- **Combat and domain relationships:** pre-run domain choice supplies pools, formations, properties, and potential resource drops while preserving horizontal positioning, automatic upward fire, distinct waves, persistent gaps, authored types, reusable behaviors, coordinated attacks, return travel, shield rules, and offscreen timing. “Modular enemy behaviors” does not reinstate deferred procedural generation. The four-type testing roster is not silently multiplied into a production catalog.
+- **Spellcrafting and progression:** elemental identity does not prescribe recipes or classes. Freeform combinations remain compatible with direct three-choice level-up modifications, one starting wand, cast/version attribution, local event rules, and pending attachment cancellation. Optional narrative unlocks do not establish actual gates. Wand unlock rewards remain provisional; domain resource uses and ecological simulation remain open.
+- **Narrative status:** the barrier's dependence on prosperity and its deterioration are confirmed story facts. Dynamic consequences, mixed-domain summoning, and detailed customization remain unconfirmed. Council sequence, act structure, meeting triggers, personalities, exact ecologies, external faction, and ecological damage mechanics remain open or proposed. No authored story progression has been silently turned into a population simulator or fixed domain order.
+- **Organization and duplication:** Narrative and domains is authoritative for world, characters, and story beats; affected gameplay pages link to it and state only their integration constraints. Updated the unconfirmed wand-structure log to retain the paused discussion. Historical audit 1 remains a dated-by-commit record rather than current rules.
+- **Scope and presentation:** council scenes reuse a location and portrait/dialogue assets; short animation versus illustrated presentation remains open. No exploration, base-building, economy, additional management systems, engine, platform, or finished art style was added by inference.
+- **Substantive conflicts:** none identified requiring approval. Integration questions are explicitly open: summoning/formation fiction, resource use, ecological progression, access conditions, and later hostile encounters. The narrative update changes the formerly provisional premise; unrelated confirmed gameplay rules were preserved.

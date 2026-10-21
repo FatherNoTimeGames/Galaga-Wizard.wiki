@@ -14,6 +14,10 @@ Spellcrafting is a primary source of the game's depth and appeal. The system mus
 
 [Player interaction](Player-Interaction-and-Discovery) establishes one starting wand, automatic upward basic casting, and direct structural spell modifications selected from three level-up options. Event-based composition must support that workflow without requiring a manual component editor.
 
+### Narrative and elemental freedom
+
+The [four primary domains](Narrative-and-Domains) provide different targets and materials, not restrictive elemental classes or predetermined recipes. Narrative progression may introduce advanced behaviors, but no specific story-gated unlock is approved. Preserve freeform event-based combinations within the agreed direct level-up workflow.
+
 ### World interactions
 
 Effects operate through the shared [properties and interaction rules](Properties-and-Interactions). Applicable bodies and equipment can participate. A status effect can be a payload; attachment does not inherently exclude corrosion or other statuses.
@@ -81,7 +85,7 @@ Requested record of discussed possibilities, not approved mechanics or a product
 
 | Topic | Discussed proposal | Still unresolved |
 | --- | --- | --- |
-| Wand structure | Standard wand fires automatically at an interval; modifications can change its behavior | Modification categories or slots, capacity, binding, replacement, and cadence rules |
+| Wand structure | Standard wand fires automatically at an interval; modification roles include casting rhythm, cast pattern, delivery behavior, payload, and event rules. Recommended: named categories with explicit capacity and compatibility, rather than necessarily one socket per category | Category adoption, literal sockets versus categories, capacity, binding, replacement, and cadence rules remain unconfirmed. Return here after the narrative update |
 | Repetition | Repeat an action at intervals for a finite lifetime or count | Concrete repetition behavior, resource costs, and limits; finite bounds are already a confirmed requirement |
 | Repeating host destruction | Stop future activations but allow already-created independent effects to finish | Active emitter cleanup and what counts as independent; pending delayed attachments already cancel on host destruction |
 | Branching | Create child deliveries with explicit inheritance and finite depth | What children inherit, whether and how branching repeats, counts and budgets; scope must already be explicit |

@@ -2,6 +2,10 @@
 
 ## Confirmed
 
+### Pre-run domain selection
+
+Before each run, choose which [domain](Narrative-and-Domains) to summon enemies from. The selected source determines the available enemy pool, formations, creature properties, and potential resource drops. This is initially the protagonist's deliberate summoning activity, not a defensive response to invasion. There is no prescribed fixed domain completion order.
+
 ### Live combat
 
 The player manually positions their character. Basic casting is automatic. The initial upward-fire baseline below supersedes the earlier manual target-selection direction.
@@ -49,7 +53,7 @@ No numerical balance, input scheme, platform, or engine is established by these 
 
 ## Agreed loop outline
 
-Select a starting wand from unlocked types → fight distinct, clearable [formation waves](Formation-Behavior) using horizontal movement and automatic upward fire → on leveling, pause and choose one of three direct spell upgrades → resume combat. Encyclopedia inspection is available as a separate full pause, with knowledge retained between runs. Run-ending conditions and reward details remain open.
+Choose a summoning domain and select a starting wand from unlocked types (exact selection order remains open) → fight distinct, clearable [formation waves](Formation-Behavior) using horizontal movement and automatic upward fire → on leveling, pause and choose one of three direct spell upgrades → resume combat. Encyclopedia inspection is available as a separate full pause, with knowledge retained between runs. Run-ending conditions and reward details remain open. Domain choice determines potential resource drops; resource uses and domain-development representation are not yet mechanics. See [Narrative and domains](Narrative-and-Domains).
 
 ## Dependencies
 
