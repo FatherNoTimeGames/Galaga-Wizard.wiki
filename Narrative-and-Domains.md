@@ -72,7 +72,7 @@ These are flexible story beats, not confirmed meeting counts, placement, act bou
 
 The appointment and first meeting with the other wizards are confirmed premise details. The sequence above, beyond those facts and the established crisis, remains a proposed structure.
 
-Narrative progression may introduce advanced spell behaviors. Whether it does, and the unlock conditions, are open. It must preserve [event-based spellcrafting](Spellcrafting) and freeform combinations through the established direct level-up upgrades, not replace them with elemental recipes or require a manual spell editor.
+Narrative progression may introduce advanced spell behaviors. Whether it does, and the unlock conditions, are open. It must preserve [event-based spellcrafting](Spellcrafting) and freeform combinations through the established direct level-up upgrades, not replace them with elemental recipes or require a manual spell editor during a run. Proposed pre-run hub crafting is a separate design question.
 
 ## Potential future features — unconfirmed
 

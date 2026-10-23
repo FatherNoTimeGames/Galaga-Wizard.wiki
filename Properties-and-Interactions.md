@@ -61,6 +61,6 @@ This selects a testing set, not detailed mechanics, numerical balance, or requir
 
 The [base shield](Formation-Behavior) absorbs shots and receives their effects according to its own properties. The [spell worked baseline](Spellcrafting) resolves the shield-breaking impact without direct damage overflow to the body. Shield bypass and area-effect behavior remain open.
 
-[Player interaction and discovery](Player-Interaction-and-Discovery) establishes automatic upward fire, direct level-up spell modifications, and persistent learned knowledge. Interactions must work within that control baseline and eventually support discoverable spell combinations without requiring manual component arrangement.
+[Player interaction and discovery](Player-Interaction-and-Discovery) establishes automatic upward fire, direct level-up spell modifications, and persistent learned knowledge. Interactions must work within that control baseline and eventually support discoverable spell combinations without requiring manual component arrangement during a run. Pre-run hub configuration is a separate design question.
 
 Timed effects pause on offscreen returning enemies, as defined in [Formation behavior](Formation-Behavior); specific equipment effect rules must remain consistent with that policy. The selected [event-based spell composition model](Spellcrafting) will use these rules; its detailed mechanics and implementation architecture remain open. No engine or platform is selected.

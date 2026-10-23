@@ -12,7 +12,11 @@ Spellcrafting is a primary source of the game's depth and appeal. The system mus
 
 ### Player workflow
 
-[Player interaction](Player-Interaction-and-Discovery) establishes one starting wand, automatic upward basic casting, and direct structural spell modifications selected from three level-up options. Event-based composition must support that workflow without requiring a manual component editor.
+[Player interaction](Player-Interaction-and-Discovery) establishes one starting wand, automatic upward basic casting, and direct structural spell modifications selected from three level-up options. Event-based composition must support that workflow without requiring a manual component editor during a run. Pre-run hub crafting is being considered separately.
+
+### Hub setup and accumulated upgrades
+
+[Player interaction](Player-Interaction-and-Discovery) defines hub configuration as the starting setup, run upgrades that accumulate across waves, and an end-of-run reset back to that setup. Combat upgrades do not occupy exclusive behavior slots or have an arbitrary maximum rank. Compatibility, effect scope, stacking, and finite execution still apply. Exact hub slots and the shared upgrade pool remain proposals in the log below.
 
 ### Narrative and elemental freedom
 
@@ -85,7 +89,9 @@ Requested record of discussed possibilities, not approved mechanics or a product
 
 | Topic | Discussed proposal | Still unresolved |
 | --- | --- | --- |
-| Wand structure | Standard wand fires automatically at an interval; modification roles include casting rhythm, cast pattern, delivery behavior, payload, and event rules. Recommended: named categories with explicit capacity and compatibility, rather than necessarily one socket per category | Category adoption, literal sockets versus categories, capacity, binding, replacement, and cadence rules remain unconfirmed. Return here after the narrative update |
+| Wand structure | Working vocabulary: firing mode, shot pattern, projectile behavior, payload, and event rules. Firing modes would be distinct single, double-tap, burst, rapid-fire, or artillery behaviors | Category definitions, mode composition, pattern compatibility, and whether a whole burst is one cast remain unconfirmed; one-active-per-category during combat was not adopted |
+| Hub crafting | Use the same mechanic-changing upgrades available during runs, with one upgrade per generic behavior slot and no slot restriction by behavior category | Hub crafting model, number of slots, duplicate choices, binding/order, compatibility, acquisition, and relation to wand identity remain proposals |
+| Wand tiers | The user originally considered tiers primarily affecting base damage | No tier system, stat progression, crafting currency, or unlock economy is approved |
 | Repetition | Repeat an action at intervals for a finite lifetime or count | Concrete repetition behavior, resource costs, and limits; finite bounds are already a confirmed requirement |
 | Repeating host destruction | Stop future activations but allow already-created independent effects to finish | Active emitter cleanup and what counts as independent; pending delayed attachments already cancel on host destruction |
 | Branching | Create child deliveries with explicit inheritance and finite depth | What children inherit, whether and how branching repeats, counts and budgets; scope must already be explicit |

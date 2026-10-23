@@ -11,8 +11,8 @@ After every design documentation commit, review its changes, affected system dep
 ## Audit tracking
 
 - Counting scope: design documentation commits starting with the first agreed-concept documentation commit. The pre-existing initial welcome-page commit is excluded.
-- Total design documentation commits: **20**.
-- Commits since the last full audit: **0** (audit completed with commit 20).
+- Total design documentation commits: **21**.
+- Commits since the last full audit: **1** (last audit completed with commit 20).
 - Next full audit due at design documentation commit: **30**.
 - Full audits completed: **2**.
 

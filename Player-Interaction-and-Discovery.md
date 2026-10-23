@@ -14,9 +14,19 @@ The design centers on exploiting relationships within enemy formations through s
 
 ### Run upgrades and wands
 
-During a run, leveling up presents three upgrade options. This is the chosen cadence for spell changes, inspired by Vampire Survivors. Level-up choices directly apply structural spell modifications rather than awarding components for manual arrangement. Choices should visibly develop spell behavior, rather than consist mostly of damage and cooldown bonuses. Freeform spell editing between encounters has not been adopted.
+During a run, leveling up presents three upgrade options. This is the chosen cadence for spell changes, inspired by Vampire Survivors. Level-up choices directly apply structural spell modifications rather than awarding components for manual arrangement. Choices should visibly develop spell behavior, rather than consist mostly of damage and cooldown bonuses. Freeform spell editing between waves within a run has not been adopted; this does not prohibit proposed pre-run hub crafting.
 
 Each run starts with one selected wand. Additional wand types unlock persistently for selection in future runs. Wands have different base behaviors, which in-combat upgrades modify. The initial prototype uses one wand per run rather than multiple active wands.
+
+### Hub preparation and run upgrade persistence
+
+The hub holds pre-run loadout configuration, including any exclusive choices not already fixed by the selected wand. The exact crafting interface and what it can configure remain open. The saved configuration supplies the starting setup for future runs; it is distinct from temporary run upgrades.
+
+Combat upgrades persist across all waves within a run and reset when the run ends. They accumulate rather than compete for exclusive behavior slots, with no fixed upgrade-slot count or arbitrary maximum upgrade rank. Repeated upgrades must continue contributing under explicit stacking and compatibility rules, which remain to be defined.
+
+Unlimited build growth does not mean an infinitely executing spell. Each cast and reaction chain must remain finite under the [composition safeguards](Spellcrafting). Numerical stacking, branching limits, and performance behavior remain open.
+
+For these rules, a wave is an encounter within a run. “Stage” is not yet a separate progression unit; a wave transition does not reset the build.
 
 Level-up selection pauses combat. During this pause, the player may choose an upgrade but cannot move or issue other combat commands. This is a distinct interface from encyclopedia inspection, which allows no gameplay commands.
 
